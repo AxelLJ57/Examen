@@ -2,6 +2,7 @@ import java.util.Scanner;
 public class Examen {
     public static void main(String[] args) {
     Scanner sc=new Scanner(System.in);
+    final int EDAD =1;
     int menorh=0, menorm=0;
     int jovenh=0, jovenm=0;
     int adultojh=0, adultojm=0;
