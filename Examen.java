@@ -30,6 +30,12 @@ public class Examen {
                 jovenh=jovenh+jovenh;
                 jovenh++;
             }
+            break;
+            case 22-30:
+                if (genero=='h'||genero=='H') {
+                    adultojh=adultojh+adultojh;
+                    adultojh++;
+                }
             default:
                 break;
         }
