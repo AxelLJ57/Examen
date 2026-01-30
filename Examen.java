@@ -29,16 +29,43 @@ public class Examen {
             if (genero=='h'||genero=='H') {
                 jovenh=jovenh+jovenh;
                 jovenh++;
+            }else{
+                jovenm=jovenm+jovenm;
+                jovenm++;
             }
             break;
             case 22-30:
                 if (genero=='h'||genero=='H') {
                     adultojh=adultojh+adultojh;
                     adultojh++;
+                }else{
+                    adultojm=adultojm+adultojm;
+                    adultojm++;
                 }
+                break;
+                case 31-60:
+                    if (genero=='h'||genero=='H') {
+                        adultoh=adultoh+adultoh;
+                        adultoh++;
+                    }else{
+                        adultom=adultom+adultom;
+                        adultom++;
+                    }
+                    break;
+                    case 60-1000:
+                        if (genero=='h'||genero=='H') {
+                            adulmayh=adulmayh+adulmayh;
+                            adulmayh++;
+                        }else{
+                            adulmaym=adulmaym+adulmaym;
+                            adulmaym++;
+                        }
+                        break;
             default:
+                System.out.println("Opcion invalida");
                 break;
         }
+        System.out.println("¿Desea registrar a otra persona?");
     }
 
     }
