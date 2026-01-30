@@ -1,4 +1,36 @@
 import java.util.Scanner;
 public class Examen {
-    
+    public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+    int menorh=0, menorm=0;
+    int jovenh=0, jovenm=0;
+    int adultojh=0, adultojm=0;
+    int adultoh=0, adultom=0;
+    int adulmayh=0, adulmaym=0;
+    int edad;
+    char genero;
+    char salida='n';
+    while (salida=='n') {
+        System.out.println("Ingrese la edad");
+        edad=sc.nextInt();
+        System.out.println("Ingrese el genero (Hombre H, mujer M)");
+        genero=sc.next().charAt(0);
+        switch (edad) {
+            case 1-16:
+                if (genero=='h'||genero=='H') {
+                    menorh=menorh+menorh;
+                    menorh++;
+                }else{
+                    menorm=menorm+menorm;
+                    menorm++;
+                }
+                break;
+        
+            default:
+                break;
+        }
+    }
+
+    }
 }
+
