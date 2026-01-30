@@ -16,7 +16,7 @@ public class Examen {
         System.out.println("Ingrese el genero (Hombre H, mujer M)");
         genero=sc.next().charAt(0);
         switch (edad) {
-            case 1-16:
+            case 1-15:
                 if (genero=='h'||genero=='H') {
                     menorh=menorh+menorh;
                     menorh++;
@@ -25,7 +25,11 @@ public class Examen {
                     menorm++;
                 }
                 break;
-        
+        case 16-21:
+            if (genero=='h'||genero=='H') {
+                jovenh=jovenh+jovenh;
+                jovenh++;
+            }
             default:
                 break;
         }
